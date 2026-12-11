@@ -1,3 +1,5 @@
+import java.util.*;
+
 public class Largest_array {
     public static void main(String[] args){
         int marks[] = {97, 99, 97, 1000};
@@ -7,6 +9,6 @@ public class Largest_array {
                 largest_num = marks[i];
             }
         }
-        System.out.println("The largest Number in the array is; " + largest_num);
+        System.out.println("The largest Number in the array is: " + largest_num);
     }
 }
