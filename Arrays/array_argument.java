@@ -1,3 +1,4 @@
+package Arrays;
 public class array_argument {
     public static void update(int marks[] , int nonChangable){
         nonChangable = 10;

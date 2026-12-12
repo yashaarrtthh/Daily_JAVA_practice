@@ -6,7 +6,7 @@ public class array {
         marks[0] = sc.nextInt();//physics
         marks[1] = sc.nextInt();//chemistry
         marks[2] = sc.nextInt();//maths
-
+            sc.close();
         System.out.println("Physics: " + marks[0]);
         System.out.println("Chemistry: " + marks[1]);
         System.out.println("Maths: " + marks[2]);

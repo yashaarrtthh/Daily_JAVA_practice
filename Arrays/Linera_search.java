@@ -1,3 +1,4 @@
+package Arrays;
 public class Linera_search {
     public static int linearSearch(int numbers[] , int key){
         
