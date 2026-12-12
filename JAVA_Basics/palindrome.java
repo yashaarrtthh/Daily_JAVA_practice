@@ -1,3 +1,4 @@
+
 public class palindrome {
     public static boolean ispalindrome(int num){
         int copyNum = num;

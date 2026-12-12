@@ -1,3 +1,4 @@
+
 public class prime_num_optimised {
     public static boolean isprime(int n){
         for(int i = 2; i <= Math.sqrt(n); i++){

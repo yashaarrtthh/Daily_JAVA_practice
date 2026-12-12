@@ -1,3 +1,4 @@
+package Arrays;
 public class Largest_array {
     public static void main(String[] args){
         int marks[] = {97, 99, 97, 1000};

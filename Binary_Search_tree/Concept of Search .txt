@@ -1,3 +1,3 @@
 In worst case scenario if we travel from root to leaf whole path, the  maximum path is O(H).
 The time complexity used to be O(N) in normal balanced binay tree.
-In BST the worst case is for skewed tree either fully in left or fully in right.
+In BST the worst case is for skewed tree either fully in left or fully in right, i.e. {O(H) = O(N)}

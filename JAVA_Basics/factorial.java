@@ -1,3 +1,4 @@
+
 public class factorial {
     public static int Factorial(int n){
         int fact = 1;

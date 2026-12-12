@@ -1,3 +1,4 @@
+
 public class prime_num {
     public static boolean isprime(int n){
         boolean isprime = true;

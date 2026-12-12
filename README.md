@@ -7,7 +7,7 @@ This repository serves as a record of the concepts I have explored, the problems
 
 ## Technologies & Tools
 
-- Java
+- Java Language
 - Visual Studio Code
 - Git & GitHub
 - LeetCode
@@ -19,6 +19,3 @@ This repository is a continuous work in progress. New programmes, implementation
 ## Current Direction
 
 My current focus is on developing a deeper understanding of Java and strengthening my foundations in Data Structures & Algorithms. Alongside studying new concepts, I regularly work through programming problems to improve my logical reasoning, coding practices and approach to problem-solving.
-
-
-
